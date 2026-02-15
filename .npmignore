@@ -1,0 +1,59 @@
+# Development files
+test/
+examples/
+.gitignore
+.env
+.env.*
+*.test.js
+test-*.js
+
+# Documentation files (keep only README.md)
+GETTING-STARTED.md
+QUICK-REFERENCE.md
+PUBLISHING.md
+STRUCTURE.md
+PROJECT-SUMMARY.md
+START-HERE.md
+CONTRIBUTING.md
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Git files
+.git/
+.gitattributes
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+azure-pipelines.yml
+
+# Logs
+*.log
+npm-debug.log*
+
+# Coverage
+coverage/
+.nyc_output
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build tools
+.eslintrc*
+.prettierrc*
+tsconfig.json
+.editorconfig
+
+# Temporary
+*.tmp
+tmp/
+temp/
