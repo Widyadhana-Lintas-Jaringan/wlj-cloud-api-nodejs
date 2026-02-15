@@ -229,4 +229,4 @@ const client = new WLJCloud({ apiKey: process.env.WLJ_API_KEY });
 - 📖 [Full Documentation](README.md)
 - 🌐 [API Docs](https://wlj-cloud.id/api-docs)
 - 💻 [Examples](examples/)
-- 🐛 [Issues](https://github.com/yourusername/wlj-cloud-api-nodejs/issues)
+- 🐛 [Issues](https://github.com/Widyadhana-Lintas-Jaringan/wlj-cloud-api-nodejs/issues)

@@ -413,7 +413,7 @@ The SDK automatically handles rate limiting and retries requests when necessary.
 ## Support
 
 - 📖 [API Documentation](https://wlj-cloud.id/api-docs)
-- 🐛 [Report Issues](https://github.com/yourusername/wlj-cloud-api-nodejs/issues)
+- 🐛 [Report Issues](https://github.com/Widyadhana-Lintas-Jaringan/wlj-cloud-api-nodejs/issues)
 - 💬 Contact WLJ Cloud support
 
 ## License

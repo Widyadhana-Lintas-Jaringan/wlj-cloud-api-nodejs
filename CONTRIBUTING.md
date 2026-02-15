@@ -58,7 +58,7 @@ Before submitting a PR:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/wlj-cloud-api-nodejs.git
+git clone https://github.com/Widyadhana-Lintas-Jaringan/wlj-cloud-api-nodejs.git
 
 # Install dependencies (none currently, but for future)
 npm install
