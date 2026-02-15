@@ -1,0 +1,33 @@
+{
+  "name": "wlj-cloud-api",
+  "version": "1.0.0",
+  "description": "Node.js SDK for WLJ Cloud Reseller API - Manage VPS servers, orders, and VM operations programmatically",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "wlj-cloud",
+    "vps",
+    "cloud",
+    "hosting",
+    "api",
+    "sdk",
+    "reseller"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "homepage": ""
+}
